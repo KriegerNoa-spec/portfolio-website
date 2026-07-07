@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noah Webstudio - Moderne Websites für Unternehmen">
+    <meta name="theme-color" content="#0D0D0D">
+    <title>Noah Webstudio | Moderne Websites</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">NOAH WEBSTUDIO</div>
+            <nav class="nav">
+                <a href="#about" class="nav-link">Über uns</a>
+                <a href="#services" class="nav-link">Leistungen</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#contact" class="nav-link">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title fade-in">Moderne Websites für Unternehmen</h1>
+            <p class="hero-subtitle fade-in" style="animation-delay: 0.2s">Professionell, schnell und perfekt abgestimmt auf Marken, die online hochwertig wirken wollen.</p>
+            <button class="btn btn-primary fade-in" style="animation-delay: 0.4s" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Kontakt aufnehmen</button>
+        </div>
+    </section>
+
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">Über uns</h2>
+            <p class="about-text">Noah Webstudio erstellt moderne, minimalistische Websites für kleine Unternehmen, Selbstständige und lokale Marken. Fokus: klares Design, starke Struktur und ein Auftritt, der direkt Vertrauen schafft.</p>
+        </div>
+    </section>
+
+    <section id="services" class="section services">
+        <div class="container">
+            <h2 class="section-title">Leistungen</h2>
+            <div class="services-grid">
+                <div class="card slide-in-left">
+                    <div class="card-icon">🎨</div>
+                    <h3>Webdesign</h3>
+                    <p>Individuelle, responsive Websites mit klarem Fokus auf Übersichtlichkeit und Conversion.</p>
+                </div>
+                <div class="card slide-in-left" style="animation-delay: 0.1s">
+                    <div class="card-icon">✨</div>
+                    <h3>Branding</h3>
+                    <p>Farben, Typografie und Stil, die deine Marke professionell und wiedererkennbar machen.</p>
+                </div>
+                <div class="card slide-in-left" style="animation-delay: 0.2s">
+                    <div class="card-icon">📝</div>
+                    <h3>SEO‑Texte</h3>
+                    <p>Strukturierte Inhalte, die sowohl Kunden als auch Suchmaschinen verstehen und lieben.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <div class="portfolio-grid">
+                <div class="project slide-in-right">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%)"></div>
+                    <h3>Projekt 1 – Barber Studio</h3>
+                    <p>Cleanes One‑Page‑Design mit Fokus auf Terminbuchung und Social‑Media‑Präsenz.</p>
+                </div>
+                <div class="project slide-in-right" style="animation-delay: 0.1s">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"></div>
+                    <h3>Projekt 2 – Café & Bakery</h3>
+                    <p>Warme Farbwelt, Menü‑Übersicht und Google‑Maps‑Integration für mehr Laufkundschaft.</p>
+                </div>
+                <div class="project slide-in-right" style="animation-delay: 0.2s">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"></div>
+                    <h3>Projekt 3 – Personal Trainer</h3>
+                    <p>Starker Hero‑Bereich, Angebotsübersicht und Kontaktformular für schnelle Anfragen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Kontakt</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input id="name" type="text" placeholder="Dein Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E‑Mail</label>
+                    <input id="email" type="email" placeholder="deine@mail.de" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Nachricht</label>
+                    <textarea id="message" placeholder="Worum geht es?" required></textarea>
+                </div>
+                <button class="btn btn-primary" type="submit">Nachricht senden</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Noah Webstudio – Moderne Websites für Unternehmen</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
